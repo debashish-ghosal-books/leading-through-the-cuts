@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/leading-through-the-cuts.jpg" alt="Cover of Leading Through the Cuts" width="200" align="right">
 
-Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: templates, checklists, scripts, and configurations. The book's text isn't here.
+Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the twelve templates from the book's Appendix A. The chapters, and the scripts in them, aren't here.
 
 ## About the Book
 
@@ -17,6 +17,12 @@ Leading Through the Cuts follows a layoff in the order it happens, from the week
 - Amazon: [amazon.com/dp/B0HV3CL76F](https://www.amazon.com/dp/B0HV3CL76F)
 
 <br clear="right">
+
+## What's in This Repository
+
+| Folder | What it holds | From the book |
+|---|---|---|
+| [`templates/`](templates/) | Twelve templates, from the handoff checklist to the monthly self-audit | Appendix A |
 
 ## About the Author
 
