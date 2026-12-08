@@ -41,3 +41,7 @@ Debashish Ghosal is an engineering executive and technical author with more than
 - [The New Engineering Ladder](https://www.amazon.com/dp/B0HTVQW8DC): *What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
 
 All the books and their companion repositories: [github.com/debashish-ghosal-books](https://github.com/debashish-ghosal-books)
+
+## License and Copyright
+
+Copyright © 2026 Debashish Ghosal. All rights reserved. You may copy and adapt the templates in this repository for use inside your own organization. Don't republish or sell them. The full terms are in [LICENSE](LICENSE).
